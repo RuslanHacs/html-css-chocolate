@@ -31,7 +31,6 @@
 }
 
 
-.contacts {}
 
 .footer-captions {
     margin-bottom: 14px;
@@ -40,7 +39,7 @@
     color: #fff;
 }
 
-.contact-list {}
+
 
 .contact-item:not(:last-child) {
     margin-bottom: 4px;
@@ -69,7 +68,6 @@
     gap: 24px;
 }
 
-.footer-menu-item {}
 
 .footer-menu-link {
     display: block;
