@@ -9,6 +9,7 @@
     z-index: 999;
 
     background-color: rgba(17, 17, 17, 0.4);
+    overflow-y: auto;
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
@@ -33,15 +34,23 @@
     left: 50%;
     transform: translateX(-50%) translateY(-70%);
     opacity: 0;
-    max-width: 518px;
-    width: 100%;
-    min-height: 800px;
+    /* max-width: 518px;*/
+    max-width: 312px;
+    width: 84%;
+
+    padding: 32px 24px;
     border-radius: 15px;
-    padding: 40px;
 
     background-color: #fafafa;
     transition: 300ms ease-out 0ms;
     transition-property: transform, opacity;
+}
+
+@media only screen and (min-width: 768px) {
+    .modal-windov {
+        max-width: 518px;
+        padding: 40px;
+    }
 }
 
 .backdrop.is-open .modal-windov {
@@ -53,8 +62,8 @@
 
 .modal-btn {
     position: absolute;
-    top: 24px;
-    right: 24px;
+    top: 10px;
+    right: 10px;
 
     display: flex;
     align-items: center;
@@ -65,11 +74,27 @@
     border: none;
 }
 
+@media only screen and (min-width: 768px) {
+    .modal-btn {
+        top: 24px;
+        right: 24px;
+
+    }
+}
+
 .modal-btn-icon {
     color: #111111;
 
     transition: 300ms ease-out;
     transition-property: color;
+}
+
+@media only screen and (min-width: 768px) {
+    .modal-btn-icon {
+        width: 28px;
+        height: 28px;
+
+    }
 }
 
 .modal-btn:hover>.modal-btn-icon,
@@ -78,27 +103,49 @@
 }
 
 .modal-caption {
-    width: 300px;
-    margin-bottom: 40px;
+    max-width: 300px;
+    margin-bottom: 24px;
     font-weight: 600;
-    font-size: 24px;
-    line-height: 1.16667;
+    font-size: 20px;
+    line-height: 1.2;
     letter-spacing: -0.03em;
     text-transform: uppercase;
 
+}
+
+@media only screen and (min-width: 768px) {
+    .modal-caption {
+        margin-bottom: 40px;
+        font-size: 24px;
+        line-height: 1.17;
+    }
 }
 
 
 
 
 .modal-form-field {
-    margin-bottom: 18px;
+    margin-bottom: 12px;
+}
+
+@media only screen and (min-width: 768px) {
+    .modal-form-field {
+
+        margin-bottom: 18px;
+    }
 }
 
 .modal-form-label {
     display: block;
-    margin-bottom: 8px;
+    margin-bottom: 6px;
     color: rgba(17, 17, 17, 0.7);
+}
+
+@media only screen and (min-width: 768px) {
+    .modal-form-label {
+        margin-bottom: 8px;
+
+    }
 }
 
 .modal-form-wrapper {
@@ -106,11 +153,11 @@
 }
 
 .modal-form-input {
-    padding: 22px 62px;
+    padding: 10px 44px;
     width: 100%;
-    height: 68px;
+    height: 46px;
     border: 1px solid rgba(17, 17, 17, 0.1);
-    border-radius: 12px;
+    border-radius: 8px;
 
     outline: transparent;
 
@@ -119,10 +166,16 @@
 
     transition: 300ms ease-out;
     transition-property: border-color;
-
-
-
 }
+
+@media only screen and (min-width: 768px) {
+    .modal-form-input {
+        height: 68px;
+        padding: 22px 62px;
+        border-radius: 12px;
+    }
+}
+
 
 .modal-form-input:focus {
     border-color: #fd9222;
@@ -141,19 +194,27 @@
 
 }
 
+@media only screen and (min-width: 768px) {
+    .modal-form-icon {
+        width: 24px;
+        height: 24px;
+
+    }
+}
+
 .modal-form-input:focus+.modal-form-icon {
     color: #fd9222;
 }
 
 .modal-form-comment {
-    padding: 22px 24px;
-    width: 438px;
-    height: 138px;
+    padding: 14px 18px;
+    width: 100%;
+    height: 90px;
 
     outline: transparent;
 
     border: 1px solid rgba(17, 17, 17, 0.1);
-    border-radius: 12px;
+    border-radius: 8px;
 
     font-size: 18px;
     line-height: 1.33333;
@@ -166,6 +227,14 @@
 
 }
 
+@media only screen and (min-width: 768px) {
+    .modal-form-comment {
+        height: 138px;
+        padding: 22px 24px;
+        border-radius: 12px;
+    }
+}
+
 .modal-form-comment:focus {
     border-color: #fd9222;
 }
@@ -176,23 +245,40 @@
 }
 
 .modal-form-agrement {
-    margin-bottom: 40px;
+    margin-bottom: 24px;
+}
+
+@media only screen and (min-width: 768px) {
+    .modal-form-agrement {
+        margin-bottom: 40px;
+
+    }
 }
 
 .modal-form-policy {
 
+    display: flex;
+    align-items: center;
+    gap: 12px;
     color: rgba(17, 17, 17, 0.7);
     cursor: pointer;
+}
+
+@media only screen and (min-width: 768px) {
+    .modal-form-policy {
+        font-size: 14px;
+        line-height: 1.29;
+    }
 }
 
 .modal-checkbox {
     display: inline-flex;
     justify-content: center;
     align-items: center;
-
+    flex-shrink: 0;
     width: 20px;
     height: 20px;
-    margin-right: 12px;
+
 
 
     border-radius: 6px;

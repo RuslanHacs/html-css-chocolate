@@ -37,9 +37,6 @@ img {
     display: block;
 }
 
-.hide {
-    display: none !important;
-}
 
 button {
     cursor: pointer;
@@ -90,8 +87,6 @@ button {
 }
 
 
-
-.logo-icon {}
 
 .section {
     padding: 40px 0;
@@ -151,8 +146,7 @@ button {
     padding: 0 16px;
     margin: 0 auto;*/
 
-    outline: 1px solid red;
-    outline-offset: -2px;
+
 }
 
 /*перевизначаємо контейнер для планшета 768пх*/
@@ -239,10 +233,16 @@ button {
 
 @media only screen and (min-width: 768px) {
     .btn {
+
         padding: 14px 40px;
+        max-width: 190px;
+        height: 46px;
+
 
     }
 }
+
+.btn-outlined {}
 
 .btn-filled {
     color: #fff;
@@ -256,7 +256,6 @@ button {
 
 }
 
-.btn-outlined {}
 
 .primary {
     border-color: #fff;
@@ -272,6 +271,7 @@ button {
 .secondary {
     display: block;
     margin: 0 auto;
+
     border-color: #fd9222;
 }
 
