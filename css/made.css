@@ -1,0 +1,91 @@
+.made {}
+
+
+
+
+.made-title {}
+
+.made-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+@media only screen and (min-width:1168px) {
+    .made-wrapper {
+        flex-direction: row;
+
+    }
+}
+
+.mede-left-side {
+    max-width: 600px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.made-ills {
+    max-width: 100%;
+}
+
+.made-rith-side {
+    max-width: 600px;
+    border-radius: 15px;
+    padding: 32px;
+    background-color: #fff;
+}
+
+@media only screen and (min-width:1168px) {
+    .made-rith-side {
+        max-width: 516px;
+    }
+}
+
+.made-caption {
+    max-width: 350px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.33;
+
+}
+
+@media only screen and (min-width: 768px) {
+    .made-caption {
+        margin-bottom: 28px;
+    }
+}
+
+.made-list {}
+
+.made-item {
+    display: flex;
+    gap: 8px;
+}
+
+
+.made-item::before {
+    content: '';
+    flex-shrink: 0;
+    display: inline-block;
+    margin-top: 5px;
+    border-radius: 50%;
+    background-color: #4c4c4c;
+    width: 8px;
+    height: 8px;
+    border: 1px solid #eceded;
+
+
+}
+
+.made-item:not(:last-child) {
+
+    margin-bottom: 18px;
+}
+
+@media only screen and (min-width: 1168px) {
+    .made-item:not(:last-child) {
+        margin-bottom: 24px;
+    }
+}
